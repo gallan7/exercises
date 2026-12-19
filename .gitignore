@@ -1,0 +1,7 @@
+# local ignores - gallan7
+.vscode/
+.env.*.local
+*.log
+.pytest_cache/
+.DS_Store
+*.local
